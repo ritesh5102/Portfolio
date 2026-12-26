@@ -72,7 +72,7 @@ while ($true) {
         if ($LASTEXITCODE -eq 0) {
             git push origin $Branch
             if ($LASTEXITCODE -eq 0) {
-                Write-Host "[$(Get-Date -Format 'HH:mm:ss')] Pushed to origin/$Branch. AWS Amplify will now update the live site." -ForegroundColor Green
+                Write-Host "[$(Get-Date -Format 'HH:mm:ss')] Pushed to origin/$Branch. GitHub Actions will now deploy to GoDaddy." -ForegroundColor Green
             }
             else {
                 Write-Host "[$(Get-Date -Format 'HH:mm:ss')] git push failed." -ForegroundColor Red

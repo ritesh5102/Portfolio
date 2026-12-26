@@ -1,4 +1,4 @@
-name: CI & Deploy to GoDaddy
+name: CI
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 jobs:
-  build-and-deploy:
+  build-and-lint:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -27,15 +27,3 @@ jobs:
 
       - name: Build production bundle
         run: npm run build
-
-      - name: Deploy dist to GoDaddy via FTPS
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.6
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          port: 21
-          local-dir: ./dist/
-          server-dir: /public_html/

@@ -90,19 +90,31 @@ const Hero = () => {
           Investigation Specialist at Amazon and Data &amp; Business Analyst focused on operational data quality, AI/ML workflows, and turning complex data into actionable insights.
         </p>
         
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center items-center">
           <a
             href="#projects"
-            className="px-8 py-3.5 bg-gradient-to-r from-primary to-secondary text-white rounded-xl font-semibold hover:opacity-90 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-primary/30 text-sm tracking-wide border border-primary/20"
+            className="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-primary to-secondary text-white rounded-xl font-semibold hover:opacity-90 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-primary/30 text-sm tracking-wide border border-primary/20 text-center"
           >
             View Projects
           </a>
           <a
-            href="/Ritesh_Salve_Resume.pdf"
-            download="Ritesh_Salve_Resume.pdf"
-            className="px-8 py-3.5 border border-primary/40 text-primary hover:text-white rounded-xl font-semibold hover:bg-primary/20 hover:border-primary transform hover:scale-105 transition-all duration-300 text-sm tracking-wide flex items-center gap-2 hover:shadow-lg hover:shadow-primary/10"
+            href="/Ritesh_Salve_Resume%20(2).pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto px-7 py-3.5 border border-secondary/40 text-secondary hover:text-white rounded-xl font-semibold hover:bg-secondary/20 hover:border-secondary transform hover:scale-105 transition-all duration-300 text-sm tracking-wide flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-secondary/10"
           >
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+            </svg>
+            View Resume
+          </a>
+          <a
+            href="/Ritesh_Salve_Resume%20(2).pdf"
+            download="Ritesh_Salve_Resume.pdf"
+            className="w-full sm:w-auto px-7 py-3.5 border border-primary/40 text-primary hover:text-white rounded-xl font-semibold hover:bg-primary/20 hover:border-primary transform hover:scale-105 transition-all duration-300 text-sm tracking-wide flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-primary/10"
+          >
+            <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
             Download Resume

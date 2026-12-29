@@ -64,7 +64,7 @@ const About = () => {
                   <p className="text-gray-400 text-sm">Sanjivani College of Engineering (SPPU), Pune</p>
                 </div>
                 <span className="px-3.5 py-1 bg-white/5 border border-white/10 rounded-full text-xs font-semibold text-gray-300 whitespace-nowrap">
-                  Graduating 2026
+                  Graduated 2026
                 </span>
               </div>
             </div>

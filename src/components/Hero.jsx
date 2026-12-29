@@ -47,7 +47,7 @@ const RoleRotator = ({ roles }) => {
 
 const Hero = () => {
   const [imgErr, setImgErr] = useState(false)
-  const targetRoles = ["AI/ML Engineer", "Data Analyst", "Full-Stack Developer"]
+  const targetRoles = ["Data Analyst", "Business Analyst", "Investigation Specialist", "AI/ML Engineer"]
 
   return (
     <section id="hero" className="min-h-screen flex items-center justify-center bg-darker relative overflow-hidden">
@@ -87,7 +87,7 @@ const Hero = () => {
         </h2>
         
         <p className="text-lg sm:text-xl text-gray-400 mb-8 max-w-2xl mx-auto leading-relaxed">
-          Building intelligent, data-driven systems and transforming complex databases into predictive assets.
+          Investigation Specialist at Amazon and Data &amp; Business Analyst focused on operational data quality, AI/ML workflows, and turning complex data into actionable insights.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

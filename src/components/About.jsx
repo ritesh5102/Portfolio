@@ -9,12 +9,12 @@ const About = () => {
   }
 
   const coreCompetencies = [
-    'Machine Learning', 
-    'Generative AI & LLMs',
-    'Data Science & Analytics', 
-    'FastAPI / Flask', 
-    'Cloud Systems (AWS)', 
-    'Full-Stack Integration'
+    'Data & Business Analytics',
+    'SQL & Python',
+    'Power BI & Reporting',
+    'AI/ML Data Operations',
+    'Quality & UAT Validation',
+    'Machine Learning & AWS'
   ]
 
   return (
@@ -32,26 +32,27 @@ const About = () => {
             onMouseMove={handleMouseMove}
             className="glass-card glow-spotlight rounded-2xl p-8 hover:-translate-y-1 transition-all duration-300"
           >
-            {/* Open to Opportunities Badge */}
+            {/* Current Role Badge */}
             <div className="flex justify-center mb-6">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-semibold uppercase tracking-wider animate-pulse">
-                <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
-                Currently open to opportunities
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-semibold uppercase tracking-wider">
+                <span aria-hidden="true" className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Investigation Specialist at Amazon • Open to Analytics Roles
               </span>
             </div>
 
             <p className="text-lg text-gray-300 leading-relaxed mb-6 font-sans">
-              I'm a passionate AI Developer and Software Engineer with a strong foundation in 
-              machine learning, LLM integrations, and modern cloud technologies. I specialize in building 
-              intelligent applications and leveraging state-of-the-art AI services to solve complex problems.
+              I am currently working as an <span className="text-white font-semibold">Investigation Specialist at Amazon</span> (Remote, India),
+              where I review operational video data, investigate discrepancies, perform quality checks, and support AI/ML data operations
+              through accurate human-in-the-loop reviews.
             </p>
             <p className="text-lg text-gray-300 leading-relaxed mb-6 font-sans">
-              My journey in tech is driven by creating systems that combine cognitive computing capabilities (NLP, Computer Vision) 
-              with solid backend development. I work extensively with Python, LangChain, API integrations (OpenAI, Hugging Face), and cloud architectures like AWS.
+              Focused on <span className="text-white font-semibold">Data Analyst and Business Analyst</span> roles, I bring hands-on experience
+              from internships at Scatterpie Analytics and Godrej Infotech Ltd. in SQL, Python, Power BI, requirement elicitation,
+              UAT validation, and machine learning workflows.
             </p>
             <p className="text-lg text-gray-300 leading-relaxed font-sans">
-              I thrive on continuous learning and am excited about deploying robust AI systems. 
-              Let's connect and build something smart together!
+              I combine strong attention to detail, structured problem-solving, and analytical rigor to transform complex
+              operational and business data into reliable insights and well-documented decisions.
             </p>
 
             {/* B.Tech Education Sub-block */}
